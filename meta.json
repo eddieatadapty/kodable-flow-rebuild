@@ -1,0 +1,28 @@
+{
+  "app": "Kodable Basics",
+  "domain": "kodable.com",
+  "scope": "flows",
+  "page": "https://eddieatadapty.github.io/kodable-flow-rebuild/",
+  "flows": [
+    { "channel": "Apple Ads", "term": "kodable", "headline": "Kodable from school, now at home.", "asks": ["Does your child play Kodable at school?"], "paywall_opens_on": "school proof: over 50% of U.S. elementary schools, ★ 4.7, a parent’s words", "note": "sign in with Clever, Google Classroom or a class code before any price" },
+    { "channel": "Apple Ads", "term": "bug world by kodable", "headline": "Write real code, starting now.", "asks": ["What grade is your coder in?"], "paywall_opens_on": "the child’s result, then “Show this to a grown-up.”", "note": "a first line of JavaScript in the Fuzzy.js editor before any price" },
+    { "channel": "Apple Ads", "term": "kidcoding - learn to code", "headline": "Coding games kids actually ask to play.", "asks": ["How old is your child?"], "paywall_opens_on": "the Yearly plan, $10.00 a month, with Monthly and Lifetime", "note": "the first arrow maze before any price" }
+  ],
+  "prices": { "yearly": "$119.99", "monthly": "$24.99", "lifetime": "$199.99", "yearly_per_month": "$10.00", "saving": "60%", "trial": "free trial, length not confirmed (7 days on kodable.com, a 3-day Parent Trial in the App Store list)", "source": "US App Store in-app purchases; kodable.com/parents" },
+  "today": { "text": "every install meets the same first launch, whatever they searched", "source": "audit_frames" },
+  "rebuild": "each Apple Ads search opens its own first screen, one question and a first win before a paywall said to the grown-up",
+  "ideas": [
+    { "n": 1, "title": "Open on what they searched", "screen": "Arrive", "outcome": "purchases +5–10%" },
+    { "n": 2, "title": "Ask one question, and use the answer", "screen": "One question", "outcome": "purchases +5–10%" },
+    { "n": 3, "title": "A first win before any price", "screen": "First win", "outcome": "purchases +10–20%" },
+    { "n": 4, "title": "Speak to the grown-up at the paywall", "screen": "Paywall", "outcome": "purchases +5–15%" },
+    { "n": 5, "title": "Make the year plain, with Lifetime third", "screen": "Paywall", "outcome": "ARPU +5–10%" }
+  ],
+  "outcome": { "purchases": "+10–20%", "arpu": "+5–10%", "note": "they overlap, so they don’t add up" },
+  "findings": [
+    "Your ad shows on 75% of US searches for your own name, “kodable” (Apple Ads, 18 Nov–18 Dec 2026, account-level).",
+    "kodable.com offers a free 7-day trial; the App Store list of in-app purchases has a “3-day Parent Trial”.",
+    "The Meta Ad Library shows no Kodable ads; Apple Ads is the only channel we see."
+  ],
+  "wrapped": "https://eddieatadapty.github.io/kodable-flow-rebuild/wrapped.html"
+}
